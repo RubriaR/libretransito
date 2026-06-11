@@ -17,8 +17,8 @@ The work explores the paradox between universal human rights—which often exist
 **Technology:** HTML, CSS, JavaScript
 
 **Sound Assets:** Sourced via Freesound
-* **Rap.wav by Keitwenn -- https://freesound.org/s/683980/ -- License: Attribution 4.0 
-* **8-bit Error by SamsterBirdies -- https://freesound.org/s/363920/ -- License: Creative Commons 0 
-* **Single Keyboard Stroke by moogleoftheages -- https://freesound.org/s/564507/ -- License: Creative Commons 0
+* Rap.wav by Keitwenn -- https://freesound.org/s/683980/ -- License: Attribution 4.0 
+* 8-bit Error by SamsterBirdies -- https://freesound.org/s/363920/ -- License: Creative Commons 0 
+* Single Keyboard Stroke by moogleoftheages -- https://freesound.org/s/564507/ -- License: Creative Commons 0
   
 *© All rights reserved. Rubria Rocha de Luna, 2026.* 
